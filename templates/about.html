@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="panel">
+    <h1>About {{ app_name }}</h1>
+    <p>This app uses FastAPI for routing and Jinja2 for rendering HTML.</p>
+    <p>There is no database connection. The data comes from a normal Python list.</p>
+</section>
+{% endblock %}

@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="top-books-container">
+
+    <h1>🏆 Top Selling Books</h1>
+
+    <div class="books-grid">
+        {% for book in top_books %}
+        <div class="book-card">
+            <h2>{{ book.title }}</h2>
+
+            <p>
+                <strong>Author:</strong>
+                {{ book.author }}
+            </p>
+
+            <p>
+                <strong>Sales:</strong>
+                {{ book.sales }}
+            </p>
+
+            <p class="sales">{{ book.sales }}</p>
+
+        </div>
+        {% endfor %}
+    </div>
+
+</div>
+
+{% endblock %}
